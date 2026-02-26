@@ -1,0 +1,37 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "muhammad-dev-efdab",
+          "appId": "1:468299565844:android:379f9e7d5707123eb15001",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "muhammad-dev-efdab",
+          "configurations": {
+            "android": "1:468299565844:android:379f9e7d5707123eb15001",
+            "ios": "1:468299565844:ios:d21ac7cf2d7db564b15001",
+            "web": "1:468299565844:web:d0985db6401d0d4eb15001"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
